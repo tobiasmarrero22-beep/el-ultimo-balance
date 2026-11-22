@@ -212,8 +212,29 @@ FALLBACK.update({
     "b03": dict(type="num", start=0, end=3790, suffix=" M$", label="GTA 6, PRIMER DÍA"), "b04": dict(type="quote", text="LA HISTORIA COMPLETA\nEN EL CANAL 👆"),
 })
 
-THUMBS = []  # se definen al tener las imágenes
-THUMBS_TOP = []
+THUMBS = [
+    dict(img="offer_table", zoom=1.25, cx=0.72, shade=["left", 230, 0.6], items=[
+        ["text", 45, 50, "2.000 M$", 190, "white", "la"], ["stamp", "RECHAZADO", 330, 470, -10, 110]]),
+    dict(img="launch_queue", zoom=1.05, cx=0.6, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "3.790 M$", 200, "yellow", "la"], ["text", 45, 310, "EN 1 DÍA", 170, "white", "la"], ["badge", 45, 540, 400, 660, "GTA 6", 100]]),
+    dict(img="offer_table", zoom=1.25, cx=0.72, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "DIJERON", 170, "white", "la"], ["text", 45, 270, "QUE NO", 190, "red", "la"], ["badge", 45, 520, 500, 640, "2.000 M$", 100]]),
+    dict(img="launch_queue", zoom=1.05, cx=0.6, shade=["left", 220, 0.55], items=[
+        ["text", 45, 60, "GTA 6", 230, "yellow", "la"], ["badge", 45, 380, 560, 510, "3.790 M$", 110]]),
+    dict(img="trading_up", zoom=1.05, cx=0.6, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "2.000 M$", 150, "red", "la"], ["text", 45, 250, "→ 3.790 M$", 150, "yellow", "la"], ["text", 45, 440, "EN UN DÍA", 120, "white", "la"]]),
+    dict(img="courthouse", zoom=1.1, cx=0.6, shade=["left", 220, 0.6], items=[
+        ["text", 45, 60, "EL JEFE", 180, "white", "la"], ["text", 45, 290, "CULPABLE", 170, "red", "la"]]),
+    dict(img="game_shelf_2005", zoom=1.1, cx=0.7, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "RETIRADO", 170, "red", "la"], ["text", 45, 280, "DE LAS", 140, "white", "la"], ["text", 45, 450, "TIENDAS", 160, "white", "la"]]),
+    dict(img="neon_city", zoom=1.05, cx=0.6, shade=["left", 220, 0.6], items=[
+        ["text", 45, 60, "RÉCORD", 200, "yellow", "la"], ["text", 45, 320, "HISTÓRICO", 150, "white", "la"], ["badge", 45, 540, 400, 660, "GTA 6", 100]]),
+    dict(img="office_90s", zoom=1.1, cx=0.7, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "GTA POR", 170, "white", "la"], ["text", 45, 280, "< 15 M$", 200, "yellow", "la"]]),
+    dict(img="offer_table", zoom=1.25, cx=0.72, shade=["left", 200, 0.55], items=[
+        ["stamp", "RECHAZADO", 420, 250, -10, 120], ["badge", 45, 470, 520, 600, "2.000 M$", 100]]),
+]
+THUMBS_TOP = [2, 1, 5]
 
 META = {
     "code": "013",
