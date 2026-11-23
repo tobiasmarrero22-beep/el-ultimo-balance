@@ -1,0 +1,616 @@
+1
+00:00:00,000 --> 00:00:05,334
+En dos mil ocho, la mayor empresa de videojuegos de Estados Unidos ofreció unos dos
+
+2
+00:00:05,334 --> 00:00:08,354
+mil millones de dólares por una compañía rival.
+
+3
+00:00:08,354 --> 00:00:09,639
+La respuesta fue no.
+
+4
+00:00:09,989 --> 00:00:14,713
+Esta semana, esa misma compañía vendió casi el doble de eso en un solo día.
+
+5
+00:00:14,713 --> 00:00:19,184
+Tres mil setecientos noventa millones de dólares en veinticuatro horas.
+
+6
+00:00:19,534 --> 00:00:21,726
+La compañía se llama Take-Two.
+
+7
+00:00:21,726 --> 00:00:24,210
+Y el juego, Grand Theft Auto seis.
+
+8
+00:00:24,560 --> 00:00:29,519
+Pero antes de llegar hasta aquí, esta empresa sobrevivió a un escándalo que la sacó
+
+9
+00:00:29,519 --> 00:00:34,538
+de las tiendas, a un fundador que terminó ante la justicia… y a un intento de compra
+
+10
+00:00:34,538 --> 00:00:34,957
+hostil.
+
+11
+00:00:35,907 --> 00:00:36,874
+Capítulo uno:
+
+12
+00:00:36,874 --> 00:00:38,362
+una compra de saldo.
+
+13
+00:00:39,262 --> 00:00:42,310
+Nueva York, mil novecientos noventa y tres.
+
+14
+00:00:42,310 --> 00:00:47,768
+Un joven de poco más de veinte años, Ryan Brant, funda una pequeña empresa de
+
+15
+00:00:47,768 --> 00:00:48,618
+videojuegos.
+
+16
+00:00:48,618 --> 00:00:49,894
+La llama Take-Two.
+
+17
+00:00:50,244 --> 00:00:53,227
+Durante años, Take-Two es una empresa del montón:
+
+18
+00:00:53,227 --> 00:00:57,245
+compra estudios pequeños y publica juegos que casi nadie recuerda.
+
+19
+00:00:57,595 --> 00:01:02,366
+Hasta que en mil novecientos noventa y ocho hace la compra de su vida:
+
+20
+00:01:02,366 --> 00:01:06,320
+la división de videojuegos de la discográfica alemana BMG.
+
+21
+00:01:06,670 --> 00:01:11,939
+En el paquete venían los derechos de un juego escocés bastante polémico, en el que
+
+22
+00:01:11,939 --> 00:01:13,674
+hacías de ladrón de coches.
+
+23
+00:01:13,674 --> 00:01:15,473
+Se llamaba Grand Theft Auto.
+
+24
+00:01:15,823 --> 00:01:21,594
+Ese juego lo había creado DMA Design, un estudio de Dundee, en Escocia, el mismo de
+
+25
+00:01:21,594 --> 00:01:22,498
+los Lemmings.
+
+26
+00:01:22,498 --> 00:01:27,852
+En mil novecientos noventa y nueve, Take-Two también se quedó con el estudio.
+
+27
+00:01:27,852 --> 00:01:29,799
+Hoy se llama Rockstar North.
+
+28
+00:01:30,149 --> 00:01:35,387
+Según las distintas fuentes, todo eso le costó entre nueve y catorce millones de
+
+29
+00:01:35,387 --> 00:01:35,911
+dólares.
+
+30
+00:01:35,911 --> 00:01:39,579
+Hoy, con GTA, Take-Two factura miles de millones al año.
+
+31
+00:01:39,929 --> 00:01:45,691
+Ese mismo año, unos hermanos británicos, Sam y Dan Houser, fundan en Nueva York el
+
+32
+00:01:45,691 --> 00:01:47,870
+sello que se encargaría de GTA.
+
+33
+00:01:47,870 --> 00:01:49,907
+Lo llaman **Rockstar Games**.
+
+34
+00:01:50,257 --> 00:01:55,099
+En dos mil uno sale GTA tres, la primera ciudad en tres dimensiones de la saga.
+
+35
+00:01:55,099 --> 00:01:56,018
+Es un fenómeno.
+
+36
+00:01:56,018 --> 00:01:58,225
+Y con el éxito llegan los problemas.
+
+37
+00:01:59,175 --> 00:02:00,128
+Capítulo dos:
+
+38
+00:02:00,128 --> 00:02:01,082
+el escándalo.
+
+39
+00:02:01,982 --> 00:02:02,888
+Dos mil cinco.
+
+40
+00:02:02,888 --> 00:02:06,900
+GTA San Andreas es uno de los juegos más vendidos del momento.
+
+41
+00:02:06,900 --> 00:02:10,654
+Y unos aficionados encuentran algo escondido en su código.
+
+42
+00:02:11,004 --> 00:02:15,832
+Es un minijuego de contenido sexual que los creadores habían dejado bloqueado dentro
+
+43
+00:02:15,832 --> 00:02:16,406
+del disco.
+
+44
+00:02:16,406 --> 00:02:18,763
+En internet lo bautizan «**Hot Coffee**».
+
+45
+00:02:19,113 --> 00:02:24,026
+El organismo que califica los juegos en Estados Unidos lo cambia a «solo para
+
+46
+00:02:24,026 --> 00:02:24,601
+adultos».
+
+47
+00:02:24,601 --> 00:02:28,621
+Y las grandes cadenas de tiendas lo retiran de sus estanterías.
+
+48
+00:02:28,971 --> 00:02:34,038
+Take-Two calcula el golpe de las devoluciones en veinticuatro millones y medio de
+
+49
+00:02:34,038 --> 00:02:34,539
+dólares.
+
+50
+00:02:34,539 --> 00:02:38,480
+Tiene que sacar una versión nueva del juego, sin ese contenido.
+
+51
+00:02:38,830 --> 00:02:43,467
+Después llegarían una investigación del regulador de comercio de Estados Unidos y
+
+52
+00:02:43,467 --> 00:02:46,902
+una demanda colectiva que se cerró por unos veinte millones.
+
+53
+00:02:47,252 --> 00:02:49,364
+Pero lo peor no estaba en los juegos.
+
+54
+00:02:49,364 --> 00:02:51,875
+Estaba en las oficinas de la propia empresa.
+
+55
+00:02:52,825 --> 00:02:53,688
+Capítulo tres:
+
+56
+00:02:53,688 --> 00:02:55,228
+el jefe ante la justicia.
+
+57
+00:02:56,128 --> 00:03:00,945
+Los investigadores descubren que en Take-Two se cambiaban las fechas de las opciones
+
+58
+00:03:00,945 --> 00:03:05,418
+sobre acciones, para que coincidieran con los días en que la acción estaba más
+
+59
+00:03:05,418 --> 00:03:05,820
+barata.
+
+60
+00:03:06,170 --> 00:03:11,287
+Según la fiscalía de Manhattan, lo hizo al menos en mil novecientos noventa y siete
+
+61
+00:03:11,287 --> 00:03:12,335
+y en dos mil dos.
+
+62
+00:03:12,685 --> 00:03:16,933
+Así, los directivos ganaban más dinero del que les correspondía.
+
+63
+00:03:16,933 --> 00:03:19,921
+Y el que firmaba era el fundador, Ryan Brant.
+
+64
+00:03:20,271 --> 00:03:25,110
+En febrero de dos mil siete, Brant se declara culpable de falsificar registros.
+
+65
+00:03:25,110 --> 00:03:29,827
+Evita la cárcel, pero le caen cinco años de libertad condicional y unos siete
+
+66
+00:03:29,827 --> 00:03:32,522
+millones de dólares entre multas y acuerdos.
+
+67
+00:03:32,872 --> 00:03:36,193
+Un mes después, los grandes accionistas se hartan.
+
+68
+00:03:36,193 --> 00:03:41,574
+En la junta de marzo de dos mil siete votan, echan al director general y toman el
+
+69
+00:03:41,574 --> 00:03:42,903
+control del consejo.
+
+70
+00:03:43,253 --> 00:03:48,180
+Al frente ponen a un ejecutivo de la televisión y el cine, **Strauss Zelnick**.
+
+71
+00:03:48,180 --> 00:03:51,111
+Años después sería también su director general.
+
+72
+00:03:51,111 --> 00:03:52,108
+Y todavía lo es.
+
+73
+00:03:52,458 --> 00:03:55,810
+Take-Two estaba tocada, con la acción por los suelos.
+
+74
+00:03:55,810 --> 00:04:00,426
+Y en ese momento, un gigante vio la oportunidad perfecta para quedársela.
+
+75
+00:04:01,376 --> 00:04:02,662
+Capítulo cuatro:
+
+76
+00:04:02,662 --> 00:04:03,466
+la oferta.
+
+77
+00:04:04,366 --> 00:04:05,833
+Febrero de dos mil ocho.
+
+78
+00:04:05,833 --> 00:04:10,847
+Electronic Arts, la empresa de FIFA y de los Sims, ofrece unos dos mil millones de
+
+79
+00:04:10,847 --> 00:04:12,437
+dólares por toda Take-Two.
+
+80
+00:04:12,787 --> 00:04:15,001
+El consejo la rechaza en público:
+
+81
+00:04:15,001 --> 00:04:17,819
+dice que la oferta infravalora la empresa.
+
+82
+00:04:17,819 --> 00:04:22,113
+Electronic Arts no se rinde y va directamente a los accionistas.
+
+83
+00:04:22,463 --> 00:04:26,098
+La oferta empezó en veintiséis dólares por acción.
+
+84
+00:04:26,098 --> 00:04:31,841
+Después, Electronic Arts la bajó a veinticinco con setenta y cuatro, y Take-Two
+
+85
+00:04:31,841 --> 00:04:33,513
+siguió diciendo que no.
+
+86
+00:04:33,863 --> 00:04:35,727
+Take-Two pide algo concreto:
+
+87
+00:04:35,727 --> 00:04:40,322
+esperar al lanzamiento de su próximo juego antes de hablar de dinero.
+
+88
+00:04:40,322 --> 00:04:41,987
+Ese juego era GTA cuatro.
+
+89
+00:04:42,337 --> 00:04:47,435
+Sale en abril de dos mil ocho y vende más de quinientos millones de dólares en su
+
+90
+00:04:47,435 --> 00:04:48,380
+primera semana.
+
+91
+00:04:48,380 --> 00:04:52,786
+De repente, dos mil millones por toda la empresa ya no parecían tanto.
+
+92
+00:04:53,136 --> 00:04:56,076
+En septiembre, Electronic Arts retira la oferta.
+
+93
+00:04:56,076 --> 00:04:58,282
+Take-Two sigue siendo independiente.
+
+94
+00:04:58,632 --> 00:05:03,319
+Lo que vino después demostró que había rechazado la oferta más barata de la historia
+
+95
+00:05:03,319 --> 00:05:04,379
+de los videojuegos.
+
+96
+00:05:05,329 --> 00:05:06,374
+Capítulo cinco:
+
+97
+00:05:06,374 --> 00:05:07,837
+la máquina de dinero.
+
+98
+00:05:08,737 --> 00:05:09,688
+Dos mil trece.
+
+99
+00:05:09,688 --> 00:05:15,399
+GTA cinco recauda unos ochocientos millones de dólares el primer día, y mil millones
+
+100
+00:05:15,399 --> 00:05:15,943
+en tres.
+
+101
+00:05:15,943 --> 00:05:20,021
+Ningún producto de entretenimiento había llegado tan rápido.
+
+102
+00:05:20,371 --> 00:05:21,044
+Y no paró.
+
+103
+00:05:21,044 --> 00:05:24,069
+Más de doscientos treinta millones de copias.
+
+104
+00:05:24,069 --> 00:05:29,514
+Con GTA Online, la gente lo siguió jugando, y pagando, durante más de una década.
+
+105
+00:05:29,864 --> 00:05:34,625
+Y la saga entera ya va por casi cuatrocientos setenta y cinco millones de copias.
+
+106
+00:05:34,625 --> 00:05:37,623
+Pocas marcas del entretenimiento han vendido tanto.
+
+107
+00:05:37,973 --> 00:05:40,379
+Con esa caja, Take-Two salió de compras.
+
+108
+00:05:40,379 --> 00:05:45,192
+En dos mil veintidós pagó doce mil setecientos millones de dólares por Zynga, la
+
+109
+00:05:45,192 --> 00:05:47,298
+empresa de los juegos para celular.
+
+110
+00:05:47,648 --> 00:05:52,334
+Seis veces lo que Electronic Arts había ofrecido por toda Take-Two catorce años
+
+111
+00:05:52,334 --> 00:05:52,690
+antes.
+
+112
+00:05:53,040 --> 00:05:56,296
+Mientras tanto, todos esperaban el siguiente GTA.
+
+113
+00:05:56,296 --> 00:06:01,679
+En diciembre de dos mil veintitrés, el primer tráiler de GTA seis llegó a noventa
+
+114
+00:06:01,679 --> 00:06:04,403
+millones de vistas en veinticuatro horas.
+
+115
+00:06:04,753 --> 00:06:06,467
+Pero el juego se retrasó.
+
+116
+00:06:06,467 --> 00:06:09,003
+Primero a mayo de dos mil veintiséis.
+
+117
+00:06:09,003 --> 00:06:10,580
+Y después, a noviembre.
+
+118
+00:06:10,580 --> 00:06:14,967
+Ese día, la acción de Take-Two llegó a caer un siete por ciento.
+
+119
+00:06:15,317 --> 00:06:20,243
+La empresa se jugaba años de trabajo y miles de millones a una sola fecha.
+
+120
+00:06:20,243 --> 00:06:22,239
+Y esa fecha llegó esta semana.
+
+121
+00:06:23,189 --> 00:06:24,207
+Capítulo seis:
+
+122
+00:06:24,207 --> 00:06:25,514
+el día del récord.
+
+123
+00:06:26,414 --> 00:06:29,619
+Diecinueve de noviembre de dos mil veintiséis.
+
+124
+00:06:29,619 --> 00:06:32,544
+GTA seis sale en PlayStation cinco y Xbox.
+
+125
+00:06:32,544 --> 00:06:35,609
+Al día siguiente, Take-Two anuncia la cifra.
+
+126
+00:06:35,959 --> 00:06:39,886
+Tres mil setecientos noventa millones de dólares en el primer día.
+
+127
+00:06:39,886 --> 00:06:44,526
+Según la empresa, el mayor lanzamiento de la historia del entretenimiento, por
+
+128
+00:06:44,526 --> 00:06:46,252
+encima de cualquier película.
+
+129
+00:06:46,602 --> 00:06:47,916
+Ojo con un detalle:
+
+130
+00:06:47,916 --> 00:06:53,449
+es una estimación de la propia Take-Two, y no aclara si incluye el dinero de las
+
+131
+00:06:53,449 --> 00:06:54,072
+reservas.
+
+132
+00:06:54,072 --> 00:06:57,599
+Aun así, es casi cinco veces lo que hizo GTA cinco.
+
+133
+00:06:57,949 --> 00:07:01,076
+La consultora Sensor Tower hizo su propio cálculo:
+
+134
+00:07:01,076 --> 00:07:04,453
+unos veinticuatro millones y medio de copias vendidas.
+
+135
+00:07:04,803 --> 00:07:06,362
+Y la crítica acompaña:
+
+136
+00:07:06,362 --> 00:07:12,030
+noventa y nueve sobre cien en Metacritic, la misma nota que The Legend of Zelda:
+
+137
+00:07:12,030 --> 00:07:14,652
+Ocarina of Time, el récord histórico.
+
+138
+00:07:15,002 --> 00:07:16,206
+No todo son elogios:
+
+139
+00:07:16,206 --> 00:07:21,084
+muchos críticos se quejan de que va a treinta imágenes por segundo, de un combate
+
+140
+00:07:21,084 --> 00:07:23,132
+algo torpe y de un arranque lento.
+
+141
+00:07:23,132 --> 00:07:25,059
+Pero las ventas no se resienten.
+
+142
+00:07:25,409 --> 00:07:26,023
+¿Y en PC?
+
+143
+00:07:26,023 --> 00:07:28,141
+Todavía no hay anuncio oficial.
+
+144
+00:07:28,141 --> 00:07:32,718
+Un informe de GamesBeat habla de principios de dos mil veintisiete.
+
+145
+00:07:32,718 --> 00:07:35,518
+Así que esta historia todavía no terminó.
+
+146
+00:07:35,868 --> 00:07:40,198
+Así que la próxima vez que veas el logo de Take-Two, acuérdate:
+
+147
+00:07:40,198 --> 00:07:45,972
+es la empresa que compró GTA por menos de quince millones, sobrevivió a un escándalo
+
+148
+00:07:45,972 --> 00:07:49,478
+y a su propio fundador, y rechazó dos mil millones.
+
+149
+00:07:49,828 --> 00:07:54,139
+Y que esta semana, con un solo juego, hizo casi el doble de esa oferta en
+
+150
+00:07:54,139 --> 00:07:55,261
+veinticuatro horas.
+
+151
+00:07:55,611 --> 00:07:58,919
+¿Tú ya lo estás jugando, o esperas a la versión de PC?
+
+152
+00:07:58,919 --> 00:08:00,757
+Cuéntamelo en los comentarios.
+
+153
+00:08:01,107 --> 00:08:05,828
+Y si te gustan estas historias de empresas que suben y caen, suscríbete:
+
+154
+00:08:05,828 --> 00:08:07,795
+cada semana, un nuevo balance.
+
