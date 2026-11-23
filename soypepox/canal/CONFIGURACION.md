@@ -1,7 +1,8 @@
-# @soypepox · Configuración del canal (GTA 6: directos, gameplay y clips)
+# @soypepox · Configuración del canal (GTA VI · charlas · mate)
 
-Archivos: `avatar.png` (800×800), `banner.png` (2560×1440), `marca_agua.png` (150×150) y `banner_vista_movil.png` (cómo se ve
-en el celular). Se regeneran con `python3 soypepox/canal/brand.py`.
+Estilo: el de las alertas, la pantalla de pausa y la cámara del usuario (negro con puntos, «soypepox.» en blanco, mayúsculas
+espaciadas en gris, el mate en línea). Archivos: `avatar.png` (800×800, «p.»), `banner.png` (2560×1440), `marca_agua.png` (150×150) y
+`banner_vista_movil.png` (cómo se ve en el celular). Se regeneran con `python3 soypepox/canal/brand.py`.
 
 ## YouTube Studio → Personalización
 **Marca**
