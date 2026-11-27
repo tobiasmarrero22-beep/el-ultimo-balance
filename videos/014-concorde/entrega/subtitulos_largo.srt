@@ -1,0 +1,624 @@
+1
+00:00:00,000 --> 00:00:05,297
+El siete de febrero de mil novecientos noventa y seis, un avión de pasajeros voló de
+
+2
+00:00:05,297 --> 00:00:09,143
+Nueva York a Londres en dos horas y cincuenta y tres minutos.
+
+3
+00:00:09,493 --> 00:00:13,636
+Hoy, treinta años después, ese mismo viaje dura unas siete horas.
+
+4
+00:00:13,636 --> 00:00:17,460
+En lo único que importa, la velocidad, hemos ido para atrás.
+
+5
+00:00:17,810 --> 00:00:19,982
+Ese avión se llamaba **Concorde**.
+
+6
+00:00:19,982 --> 00:00:25,028
+Volaba al doble de la velocidad del sonido, tan alto que se veía la curva de la
+
+7
+00:00:25,028 --> 00:00:25,475
+Tierra.
+
+8
+00:00:25,475 --> 00:00:28,285
+Y llegó a volar a Río, a Caracas y a México.
+
+9
+00:00:28,635 --> 00:00:30,685
+Entonces, ¿por qué desapareció?
+
+10
+00:00:30,685 --> 00:00:35,976
+¿Y por qué ahora, en dos mil veintiséis, hay gente intentando traerlo de vuelta?
+
+11
+00:00:36,926 --> 00:00:37,874
+Capítulo uno:
+
+12
+00:00:37,874 --> 00:00:38,676
+la carrera.
+
+13
+00:00:39,576 --> 00:00:40,521
+Años sesenta.
+
+14
+00:00:40,521 --> 00:00:42,846
+Las potencias compiten por todo:
+
+15
+00:00:42,846 --> 00:00:48,588
+el espacio, la bomba… y también por el avión de pasajeros más rápido del mundo.
+
+16
+00:00:48,938 --> 00:00:51,723
+Reino Unido y Francia deciden hacerlo juntos.
+
+17
+00:00:51,723 --> 00:00:55,808
+Es tan caro y tan arriesgado que ninguno de los dos se anima solo.
+
+18
+00:00:56,158 --> 00:01:01,239
+Enfrente están los soviéticos, con su propio avión supersónico, el Tupolev ciento
+
+19
+00:01:01,239 --> 00:01:02,368
+cuarenta y cuatro.
+
+20
+00:01:02,368 --> 00:01:06,633
+Y los estadounidenses, con un proyecto de Boeing todavía más grande.
+
+21
+00:01:06,983 --> 00:01:09,088
+Los soviéticos ganan por poco:
+
+22
+00:01:09,088 --> 00:01:13,507
+su avión vuela el último día de mil novecientos sesenta y ocho.
+
+23
+00:01:13,507 --> 00:01:18,629
+El Concorde despega en Toulouse dos meses después, el dos de marzo de mil
+
+24
+00:01:18,629 --> 00:01:20,593
+novecientos sesenta y nueve.
+
+25
+00:01:20,943 --> 00:01:23,009
+Y el mundo se vuelve loco.
+
+26
+00:01:23,009 --> 00:01:29,603
+Pan Am, TWA, Lufthansa, Qantas, Air India… más de una docena de aerolíneas reservan
+
+27
+00:01:29,603 --> 00:01:30,556
+su Concorde.
+
+28
+00:01:30,906 --> 00:01:35,351
+Todo apunta a que en pocos años los aviones supersónicos van a ser lo normal.
+
+29
+00:01:35,351 --> 00:01:39,161
+Pero entonces llegan dos problemas que nadie había calculado bien.
+
+30
+00:01:40,111 --> 00:01:41,156
+Capítulo dos:
+
+31
+00:01:41,156 --> 00:01:42,200
+el estampido.
+
+32
+00:01:43,100 --> 00:01:44,843
+El primero es el combustible.
+
+33
+00:01:44,843 --> 00:01:49,589
+En mil novecientos setenta y tres llega la crisis del petróleo y los precios se
+
+34
+00:01:49,589 --> 00:01:50,130
+disparan.
+
+35
+00:01:50,130 --> 00:01:53,314
+Y el Concorde bebía queroseno como ningún otro avión.
+
+36
+00:01:53,664 --> 00:01:55,098
+El segundo es el ruido.
+
+37
+00:01:55,098 --> 00:02:00,334
+Al romper la barrera del sonido, un avión produce un estampido, un trueno que se oye
+
+38
+00:02:00,334 --> 00:02:02,703
+en tierra y hace temblar las ventanas.
+
+39
+00:02:03,053 --> 00:02:07,810
+En mil novecientos setenta y tres, Estados Unidos prohíbe los vuelos supersónicos
+
+40
+00:02:07,810 --> 00:02:09,044
+civiles sobre tierra.
+
+41
+00:02:09,044 --> 00:02:12,509
+El Concorde solo podría ir a toda velocidad encima del mar.
+
+42
+00:02:12,859 --> 00:02:17,486
+Las aerolíneas hacen cuentas y, una a una, cancelan sus pedidos.
+
+43
+00:02:17,486 --> 00:02:20,088
+Al final, solo dos compran el avión:
+
+44
+00:02:20,088 --> 00:02:22,185
+British Airways y Air France.
+
+45
+00:02:22,535 --> 00:02:24,745
+Se fabrican apenas veinte Concordes.
+
+46
+00:02:24,745 --> 00:02:27,446
+Y solo catorce llegan a volar con pasajeros.
+
+47
+00:02:27,796 --> 00:02:33,654
+Aun así, el veintiuno de enero de mil novecientos setenta y seis, dos Concordes
+
+48
+00:02:33,654 --> 00:02:36,027
+despegan a la vez con pasajeros:
+
+49
+00:02:36,027 --> 00:02:38,770
+uno desde Londres y otro desde París.
+
+50
+00:02:38,770 --> 00:02:40,624
+¿Y adónde iba el francés?
+
+51
+00:02:40,624 --> 00:02:41,588
+A Sudamérica.
+
+52
+00:02:42,538 --> 00:02:43,544
+Capítulo tres:
+
+53
+00:02:43,544 --> 00:02:45,124
+Río, Caracas y México.
+
+54
+00:02:46,024 --> 00:02:51,263
+El primer vuelo comercial de Air France fue París–Río de Janeiro, con una parada en
+
+55
+00:02:51,263 --> 00:02:53,913
+Dakar, en África, para cargar combustible.
+
+56
+00:02:54,263 --> 00:02:57,874
+En abril de ese año sumó Caracas, con escala en las Azores.
+
+57
+00:02:57,874 --> 00:03:02,649
+Y en mil novecientos setenta y ocho, Ciudad de México, pasando por Washington.
+
+58
+00:03:02,999 --> 00:03:05,126
+Las escalas existían por un motivo:
+
+59
+00:03:05,126 --> 00:03:09,869
+el Concorde no tenía autonomía para cruzar distancias tan largas sin repostar.
+
+60
+00:03:10,219 --> 00:03:12,515
+Pero los asientos se llenaban poco.
+
+61
+00:03:12,515 --> 00:03:16,779
+Hacia mil novecientos ochenta y dos, Air France cerró esas rutas.
+
+62
+00:03:16,779 --> 00:03:18,813
+Era un lujo que no daba dinero.
+
+63
+00:03:19,163 --> 00:03:22,712
+El Concorde se quedó con lo único que sí funcionaba:
+
+64
+00:03:22,712 --> 00:03:24,554
+unir Europa con Nueva York.
+
+65
+00:03:24,554 --> 00:03:27,966
+Y ahí también tuvo que pelear… contra los vecinos.
+
+66
+00:03:28,916 --> 00:03:29,955
+Capítulo cuatro:
+
+67
+00:03:29,955 --> 00:03:31,319
+el club de los ricos.
+
+68
+00:03:32,219 --> 00:03:37,067
+En marzo de mil novecientos setenta y seis, Nueva York le prohíbe aterrizar en el
+
+69
+00:03:37,067 --> 00:03:38,981
+aeropuerto Kennedy por el ruido.
+
+70
+00:03:38,981 --> 00:03:40,657
+Las aerolíneas van a juicio.
+
+71
+00:03:41,007 --> 00:03:41,390
+Ganan.
+
+72
+00:03:41,390 --> 00:03:46,246
+En octubre de mil novecientos setenta y siete el Tribunal Supremo levanta la
+
+73
+00:03:46,246 --> 00:03:51,038
+prohibición, y en noviembre aterrizan los primeros Concordes en Nueva York.
+
+74
+00:03:51,388 --> 00:03:56,380
+Desde entonces, el Concorde es el avión de las estrellas, los banqueros y los
+
+75
+00:03:56,380 --> 00:03:57,158
+millonarios.
+
+76
+00:03:57,158 --> 00:04:00,400
+Londres–Nueva York en menos de tres horas y media.
+
+77
+00:04:00,750 --> 00:04:05,656
+Volaba a dos mil ciento ochenta kilómetros por hora, a dieciocho mil metros de
+
+78
+00:04:05,656 --> 00:04:06,096
+altura.
+
+79
+00:04:06,096 --> 00:04:10,624
+Desde la ventanilla se veía el cielo casi negro y la curva de la Tierra.
+
+80
+00:04:10,974 --> 00:04:16,492
+A esa velocidad, el roce con el aire lo calentaba tanto que el avión se estiraba en
+
+81
+00:04:16,492 --> 00:04:17,290
+pleno vuelo:
+
+82
+00:04:17,290 --> 00:04:20,614
+entre doce y treinta centímetros, según la fuente.
+
+83
+00:04:20,614 --> 00:04:26,066
+Sus tripulantes contaban que en la cabina se abría una rendija en la que cabía una
+
+84
+00:04:26,066 --> 00:04:26,465
+gorra.
+
+85
+00:04:26,815 --> 00:04:31,811
+Por la diferencia horaria, salías de Londres por la mañana y llegabas a Nueva York,
+
+86
+00:04:31,811 --> 00:04:35,122
+en hora local, antes de la hora a la que habías salido.
+
+87
+00:04:35,472 --> 00:04:36,959
+El precio iba a juego.
+
+88
+00:04:36,959 --> 00:04:42,165
+En dos mil tres, un billete de ida y vuelta costaba unas ocho mil trescientas
+
+89
+00:04:42,165 --> 00:04:42,639
+libras:
+
+90
+00:04:42,639 --> 00:04:44,667
+alrededor de doce mil dólares.
+
+91
+00:04:45,017 --> 00:04:48,290
+Y en mil novecientos noventa y seis llegó el récord:
+
+92
+00:04:48,290 --> 00:04:53,075
+Nueva York–Londres en dos horas, cincuenta y dos minutos y cincuenta y nueve
+
+93
+00:04:53,075 --> 00:04:53,641
+segundos.
+
+94
+00:04:53,641 --> 00:04:56,537
+Nadie lo ha superado en un avión de pasajeros.
+
+95
+00:04:56,887 --> 00:04:59,607
+Parecía que el Concorde iba a volar para siempre.
+
+96
+00:04:59,607 --> 00:05:03,104
+Hasta que una tarde de verano, todo cambió en noventa segundos.
+
+97
+00:05:04,054 --> 00:05:05,095
+Capítulo cinco:
+
+98
+00:05:05,095 --> 00:05:06,274
+noventa segundos.
+
+99
+00:05:07,174 --> 00:05:09,229
+Veinticinco de julio de dos mil.
+
+100
+00:05:09,229 --> 00:05:14,559
+El vuelo cuatro mil quinientos noventa de Air France despega de París rumbo a Nueva
+
+101
+00:05:14,559 --> 00:05:14,881
+York.
+
+102
+00:05:15,231 --> 00:05:20,340
+Minutos antes, por esa misma pista había despegado otro avión, un DC-diez de
+
+103
+00:05:20,340 --> 00:05:23,903
+Continental, que perdió una pequeña pieza de titanio.
+
+104
+00:05:24,253 --> 00:05:26,523
+El Concorde la pisa a toda velocidad.
+
+105
+00:05:26,523 --> 00:05:31,552
+Revienta un neumático, y un trozo de goma golpea el ala con tanta fuerza que rompe
+
+106
+00:05:31,552 --> 00:05:33,208
+un depósito de combustible.
+
+107
+00:05:33,208 --> 00:05:33,945
+Se incendia.
+
+108
+00:05:34,295 --> 00:05:38,301
+El avión cae sobre un hotel en Gonesse, a las afueras de París.
+
+109
+00:05:38,301 --> 00:05:42,117
+Mueren las ciento nueve personas a bordo y cuatro en tierra.
+
+110
+00:05:42,117 --> 00:05:43,516
+Ciento trece víctimas.
+
+111
+00:05:43,866 --> 00:05:48,211
+Todos los Concordes se quedan en tierra durante más de un año, mientras les
+
+112
+00:05:48,211 --> 00:05:51,049
+refuerzan los depósitos y cambian los neumáticos.
+
+113
+00:05:51,399 --> 00:05:56,388
+Vuelven en noviembre de dos mil uno, pocas semanas después de los atentados del once
+
+114
+00:05:56,388 --> 00:05:57,219
+de septiembre.
+
+115
+00:05:57,219 --> 00:06:00,307
+Y justo cuando casi nadie quería subirse a un avión.
+
+116
+00:06:01,257 --> 00:06:02,244
+Capítulo seis:
+
+117
+00:06:02,244 --> 00:06:03,373
+el último vuelo.
+
+118
+00:06:04,273 --> 00:06:09,384
+En abril de dos mil tres, British Airways y Air France anuncian el final.
+
+119
+00:06:09,384 --> 00:06:10,224
+Los motivos:
+
+120
+00:06:10,224 --> 00:06:14,565
+cada vez menos pasajeros y un mantenimiento cada vez más caro.
+
+121
+00:06:14,915 --> 00:06:19,708
+Además, Airbus, la heredera de los fabricantes, deja de dar soporte técnico.
+
+122
+00:06:19,708 --> 00:06:22,987
+Sin piezas, un avión de treinta años no puede volar.
+
+123
+00:06:23,337 --> 00:06:28,070
+Air France hace su último vuelo el treinta y uno de mayo de dos mil tres.
+
+124
+00:06:28,070 --> 00:06:30,923
+British Airways, el veinticuatro de octubre.
+
+125
+00:06:30,923 --> 00:06:34,099
+Miles de personas lo despiden en los aeropuertos.
+
+126
+00:06:34,449 --> 00:06:38,869
+El último despegue llegó el veintiséis de noviembre de dos mil tres:
+
+127
+00:06:38,869 --> 00:06:44,264
+el último Concorde fabricado voló de Londres a Filton, cerca de Bristol, la fábrica
+
+128
+00:06:44,264 --> 00:06:45,499
+donde había nacido.
+
+129
+00:06:45,849 --> 00:06:49,546
+Hoy los Concordes están en museos de Europa y Estados Unidos.
+
+130
+00:06:49,546 --> 00:06:54,333
+Y desde entonces, ningún avión de pasajeros ha vuelto a volar más rápido que el
+
+131
+00:06:54,333 --> 00:06:54,757
+sonido.
+
+132
+00:06:55,707 --> 00:06:56,868
+Capítulo siete:
+
+133
+00:06:56,868 --> 00:06:57,797
+¿el regreso?
+
+134
+00:06:58,697 --> 00:07:00,458
+Pero la historia no terminó.
+
+135
+00:07:00,458 --> 00:07:05,112
+En enero de dos mil veinticinco, el avión de pruebas XB-uno, de la empresa
+
+136
+00:07:05,112 --> 00:07:08,257
+estadounidense Boom, rompió la barrera del sonido.
+
+137
+00:07:08,607 --> 00:07:13,279
+Boom quiere fabricar un avión de pasajeros supersónico, el Overture.
+
+138
+00:07:13,279 --> 00:07:18,911
+Dice tener ciento treinta pedidos y reservas, de American Airlines, United y Japan
+
+139
+00:07:18,911 --> 00:07:21,590
+Airlines, aunque todos con condiciones.
+
+140
+00:07:21,940 --> 00:07:27,018
+En junio de dos mil veinticinco, Estados Unidos ordenó levantar la prohibición de
+
+141
+00:07:27,018 --> 00:07:28,962
+mil novecientos setenta y tres.
+
+142
+00:07:28,962 --> 00:07:33,539
+Y en julio de dos mil veintiséis, el regulador propuso las nuevas normas.
+
+143
+00:07:33,889 --> 00:07:35,221
+La clave es el ruido.
+
+144
+00:07:35,221 --> 00:07:40,361
+La NASA prueba el X-cincuenta y nueve, un avión con una nariz larguísima diseñado
+
+145
+00:07:40,361 --> 00:07:43,407
+para que el estampido suene como un golpe suave.
+
+146
+00:07:43,407 --> 00:07:47,342
+En junio de dos mil veintiséis superó la velocidad del sonido.
+
+147
+00:07:47,692 --> 00:07:52,539
+Si todo sale bien, Boom espera tener pasajeros hacia el final de esta década.
+
+148
+00:07:52,539 --> 00:07:56,757
+Pero los mismos dos problemas que hundieron al Concorde siguen ahí:
+
+149
+00:07:56,757 --> 00:07:59,212
+el combustible y el precio del billete.
+
+150
+00:07:59,562 --> 00:08:04,525
+Así que la próxima vez que pases siete horas en un avión para cruzar el Atlántico,
+
+151
+00:08:04,525 --> 00:08:05,130
+acuérdate:
+
+152
+00:08:05,130 --> 00:08:08,156
+hace treinta años se podía hacer en menos de tres.
+
+153
+00:08:08,506 --> 00:08:11,500
+¿Tú pagarías el triple por llegar en la mitad de tiempo?
+
+154
+00:08:11,500 --> 00:08:13,103
+Cuéntamelo en los comentarios.
+
+155
+00:08:13,453 --> 00:08:18,596
+Y si te gustan estas historias de empresas e inventos que suben y caen, suscríbete:
+
+156
+00:08:18,596 --> 00:08:20,454
+cada semana, un nuevo balance.
+

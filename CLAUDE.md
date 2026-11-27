@@ -125,6 +125,10 @@ tiene que pedirlo ni abrir ningún archivo para subir el vídeo.
   fechas en `cap` si la foto no es de ese día. `num` ajusta su etiqueta al ancho (antes se cortaba si pasaba de ~60 caracteres).
   18-nov (012): Wikimedia respondió «too many requests» durante más de 30 min → no esperar: generar con nano-banana-2-lite las que
   falten (7 de 7 bien) y dejar FALLBACK en el resto. Si un render se hizo con fallbacks, matarlo y relanzar: las escenas cambiadas se rehacen solas.
+- **27-nov (014):** nano-banana-2-lite dio 500 «Credits have been refunded» 4 veces seguidas (sí reembolsa: el saldo solo bajó por la voz).
+  Higgsfield: su CDN ya se descarga desde aquí, pero la cuenta tiene 0 créditos. vidIQ con `purpose: "image"` cobra 12 créditos (no 22).
+  Commons: la API sencilla responde aunque la búsqueda con miniaturas diga «espera»; si se atasca, matar y relanzar con otras consultas.
+  Buenas fuentes de dominio público: Documerica / Archivos Nacionales y Library of Congress (escenas de época), NASA (aviones y cohetes).
 - **Animación nueva en render.py (007):** escenas `board` (tablero de salidas que gira a CANCELADO), `route` (mapa con rutas
   y avión), `headline` (titular de prensa con palabra subrayada; parafrasear y citar fuente); en escenas `img`: `pop=[...]`
   (palabras clave que saltan, con clic de sonido), `shake=True`, `pop_col="red"`; barrido con desenfoque entre imágenes

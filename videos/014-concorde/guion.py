@@ -22,19 +22,9 @@
 VOICE = "i4Kar2uamCWyas8TAu31"  # Adán
 SPEED = 1.0
 
-# Fotos reales (Wikimedia Commons, solo dominio público / CC0 / CC BY) y, si faltan, ilustraciones IA (nano-banana). Prompts para la IA:
-IMAGES = {
-    "concorde_takeoff": "Photorealistic cinematic still of a white delta-wing supersonic airliner taking off with afterburners glowing, nose drooped, 1970s airport, golden hour, 16:9, no text, no logos, no airline livery",
-    "concorde_flight": "Photorealistic cinematic still of a white delta-wing supersonic airliner cruising high above the clouds, dark blue sky, curvature of the Earth on the horizon, 16:9, no text, no logos, no airline livery",
-    "concorde_ground": "Photorealistic cinematic still of a sleek white delta-wing supersonic airliner parked on an airport apron, long pointed drooping nose, 1980s, overcast sky, 16:9, no text, no logos, no airline livery",
-    "concorde_cockpit": "Photorealistic cinematic still of a 1970s supersonic airliner flight deck full of analog gauges and switches, three crew seats, dim light, 16:9, no text, no logos",
-    "concorde_cabin": "Photorealistic cinematic still of a narrow luxurious 1980s supersonic airliner cabin, grey leather seats two by two, small windows, champagne glasses, 16:9, no text, no logos",
-    "concorde_museum": "Photorealistic cinematic still of a white delta-wing supersonic airliner displayed in an aviation museum hangar, visitors looking up, 16:9, no text, no logos",
-    "x59": "Photorealistic cinematic still of a long thin experimental quiet supersonic jet with an extremely long pointed nose flying over a desert, 16:9, no text, no logos",
-    "boom_xb1": "Photorealistic cinematic still of a small white supersonic demonstrator jet flying over the Mojave desert at sunrise, 16:9, no text, no logos",
-    "jfk_airport": "Photorealistic cinematic still of a busy 1970s New York international airport terminal with travelers and departure board, 16:9, no text, no logos",
-    "rio_bay": "Photorealistic cinematic still of a white delta-wing supersonic airliner flying over Rio de Janeiro bay with Sugarloaf Mountain, 1976, 16:9, no text, no logos, no airline livery",
-    "oil_crisis": "Photorealistic cinematic still of a long line of 1970s cars waiting at a gas station during the 1973 oil crisis, 16:9, no text, no logos",
+# Fotos reales de Wikimedia Commons (solo dominio público / CC0 / CC BY) y una ilustración IA (vidIQ; DubVoice dio 500 el 27-nov):
+IMAGES = {  # el resto de las imágenes son fotos de Wikimedia Commons (fotos_creditos.json); esta se hizo con vidIQ (img_urls.txt)
+    "concorde_takeoff": "Photorealistic cinematic documentary still, NOT a thumbnail: a white delta-wing supersonic airliner with a long pointed drooped nose taking off from a runway at golden hour, four engines glowing with afterburner, landing gear just leaving the ground, heat haze, 1980s airport in the background. Plain white aircraft without airline livery. Absolutely no text, no words, no letters, no logos, no numbers. Wide 16:9 movie frame.",
 }
 
 def I(key, cap=None, pop=None, **kw):
@@ -53,7 +43,7 @@ SCENES = [
     dict(id="s02", text="Hoy, treinta años después, ese mismo viaje dura unas siete horas. En lo único que importa, la velocidad, hemos ido para atrás.",
          visual=dict(type="versus", title="NUEVA YORK → LONDRES", left=["1996", "2 h 53"], right=["HOY", "≈ 7 h"], mid="VS", lcol="yellow", rcol="red")),
     dict(id="s03", text="Ese avión se llamaba **Concorde**. Volaba al doble de la velocidad del sonido, tan alto que se veía la curva de la Tierra. Y llegó a volar a Río, a Caracas y a México.",
-         visual=I("concorde_flight", pop=["MACH 2"])),
+         visual=I("concorde_nose", pop=["MACH 2"])),
     dict(id="s04", text="Entonces, ¿por qué desapareció? ¿Y por qué ahora, en dos mil veintiséis, hay gente intentando traerlo de vuelta?",
          visual=dict(type="quote", text="¿POR QUÉ DESAPARECIÓ?\n¿POR QUÉ VUELVE?"),
          abre="P1: ¿Por qué desapareció el Concorde… y por qué quieren traerlo de vuelta?"),
@@ -69,7 +59,7 @@ SCENES = [
     dict(id="s09", text="Los soviéticos ganan por poco: su avión vuela el último día de mil novecientos sesenta y ocho. El Concorde despega en Toulouse dos meses después, el dos de marzo de mil novecientos sesenta y nueve.",
          visual=dict(type="timeline", title="LOS PRIMEROS VUELOS", points=[["31 DIC 1968", "Tu-144 (URSS)"], ["2 MAR 1969", "Concorde (Toulouse)"], ["9 ABR 1969", "Concorde británico"]], hl=1)),
     dict(id="s10", text="Y el mundo se vuelve loco. Pan Am, TWA, Lufthansa, Qantas, Air India… más de una docena de aerolíneas reservan su Concorde.",
-         visual=I("concorde_ground", pop=["MÁS DE 12 AEROLÍNEAS"])),
+         visual=I("concorde_tail", pop=["MÁS DE 12 AEROLÍNEAS"])),
     dict(id="s11", text="Todo apunta a que en pocos años los aviones supersónicos van a ser lo normal. Pero entonces llegan dos problemas que nadie había calculado bien.",
          visual=I("concorde_cockpit"), abre="P2: ¿Qué dos problemas frenaron al Concorde?"),
 
@@ -99,7 +89,7 @@ SCENES = [
     dict(id="s23", text="Pero los asientos se llenaban poco. Hacia mil novecientos ochenta y dos, Air France cerró esas rutas. Era un lujo que no daba dinero.",
          visual=dict(type="stamp", text="RUTAS CERRADAS", stamp="1982", col="red"), cierra="P3"),
     dict(id="s24", text="El Concorde se quedó con lo único que sí funcionaba: unir Europa con Nueva York. Y ahí también tuvo que pelear… contra los vecinos.",
-         visual=I("jfk_airport"), abre="P4: ¿Por qué Nueva York no quería al Concorde?"),
+         visual=I("concorde_crowd"), abre="P4: ¿Por qué Nueva York no quería al Concorde?"),
 
     # --- 04 EL CLUB DE LOS RICOS ---
     dict(id="s25", text="Capítulo cuatro: el club de los ricos.", visual=T("04", "El club de los ricos")),
@@ -127,7 +117,7 @@ SCENES = [
     dict(id="s35", text="Veinticinco de julio de dos mil. El vuelo cuatro mil quinientos noventa de Air France despega de París rumbo a Nueva York.",
          visual=dict(type="year", year="2000", sub="25 DE JULIO · VUELO 4590")),
     dict(id="s36", text="Minutos antes, por esa misma pista había despegado otro avión, un DC-diez de Continental, que perdió una pequeña pieza de titanio.",
-         visual=dict(type="quote", text="UNA PIEZA DE TITANIO\nEN LA PISTA")),
+         visual=I("concorde_wheels", pop=["UNA PIEZA DE TITANIO"])),
     dict(id="s37", text="El Concorde la pisa a toda velocidad. Revienta un neumático, y un trozo de goma golpea el ala con tanta fuerza que rompe un depósito de combustible. Se incendia.",
          visual=dict(type="timeline", title="LO QUE PASÓ", points=[["1", "Pisa la pieza de titanio"], ["2", "Revienta un neumático"], ["3", "Se rompe un depósito"]], hl=2)),
     dict(id="s38", text="El avión cae sobre un hotel en Gonesse, a las afueras de París. Mueren las ciento nueve personas a bordo y cuatro en tierra. Ciento trece víctimas.",
@@ -135,7 +125,7 @@ SCENES = [
     dict(id="s39", text="Todos los Concordes se quedan en tierra durante más de un año, mientras les refuerzan los depósitos y cambian los neumáticos.",
          visual=dict(type="stamp", text="EN TIERRA", stamp="2000-2001", col="red")),
     dict(id="s40", text="Vuelven en noviembre de dos mil uno, pocas semanas después de los atentados del once de septiembre. Y justo cuando casi nadie quería subirse a un avión.",
-         visual=I("concorde_ground"), abre="P6: ¿Qué terminó de matar al Concorde?"),
+         visual=I("concorde_livery"), abre="P6: ¿Qué terminó de matar al Concorde?"),
 
     # --- 06 EL ÚLTIMO VUELO ---
     dict(id="s41", text="Capítulo seis: el último vuelo.", visual=T("06", "El último vuelo")),
@@ -153,13 +143,13 @@ SCENES = [
     # --- 07 EL REGRESO ---
     dict(id="s46", text="Capítulo siete: ¿el regreso?", visual=T("07", "¿El regreso?")),
     dict(id="s47", text="Pero la historia no terminó. En enero de dos mil veinticinco, el avión de pruebas XB-uno, de la empresa estadounidense Boom, rompió la barrera del sonido.",
-         visual=I("boom_xb1", cap="BOOM XB-1 · ENERO DE 2025")),
+         visual=dict(type="year", year="2025", sub="BOOM XB-1 ROMPE LA BARRERA DEL SONIDO")),
     dict(id="s48", text="Boom quiere fabricar un avión de pasajeros supersónico, el Overture. Dice tener ciento treinta pedidos y reservas, de American Airlines, United y Japan Airlines, aunque todos con condiciones.",
          visual=dict(type="num", start=0, end=130, label="PEDIDOS Y RESERVAS DEL BOOM OVERTURE (CONDICIONADOS)")),
     dict(id="s49", text="En junio de dos mil veinticinco, Estados Unidos ordenó levantar la prohibición de mil novecientos setenta y tres. Y en julio de dos mil veintiséis, el regulador propuso las nuevas normas.",
          visual=dict(type="timeline", title="LA PROHIBICIÓN DE 1973", points=[["1973", "Se prohíbe sobre tierra"], ["JUN 2025", "Orden para levantarla"], ["JUL 2026", "Propuesta de nuevas normas"]], hl=2)),
     dict(id="s50", text="La clave es el ruido. La NASA prueba el X-cincuenta y nueve, un avión con una nariz larguísima diseñado para que el estampido suene como un golpe suave. En junio de dos mil veintiséis superó la velocidad del sonido.",
-         visual=I("x59", pop=["UN GOLPE SUAVE, NO UN TRUENO"])),
+         visual=I("x59", cap="NASA X-59 · TRAS SU PRIMER VUELO (OCTUBRE DE 2025)", pop=["UN GOLPE SUAVE, NO UN TRUENO"])),
     dict(id="s51", text="Si todo sale bien, Boom espera tener pasajeros hacia el final de esta década. Pero los mismos dos problemas que hundieron al Concorde siguen ahí: el combustible y el precio del billete.",
          visual=dict(type="quote", text="COMBUSTIBLE · PRECIO\nLOS MISMOS PROBLEMAS"), cierra="P7"),
 
@@ -169,12 +159,13 @@ SCENES = [
     dict(id="s53", text="¿Tú pagarías el triple por llegar en la mitad de tiempo? Cuéntamelo en los comentarios.",
          visual=dict(type="quote", text="¿PAGARÍAS EL TRIPLE\nPOR LLEGAR EN LA MITAD?")),
     dict(id="s54", text="Y si te gustan estas historias de empresas e inventos que suben y caen, suscríbete: cada semana, un nuevo balance.",
-         visual=I("concorde_takeoff")),
+         visual=I("concorde_parked")),
 ]
 
 FALLBACK = {
     "s01": dict(type="num", start=0, end=173, suffix=" min", label="NUEVA YORK → LONDRES · 7 DE FEBRERO DE 1996"),
     "s03": dict(type="num", start=0, end=2180, suffix=" km/h", label="MACH 2: EL DOBLE DE LA VELOCIDAD DEL SONIDO"),
+    "s36": dict(type="quote", text="UNA PIEZA DE TITANIO\nEN LA PISTA"),
     "s10": dict(type="quote", text="PAN AM · TWA · LUFTHANSA\nQANTAS · AIR INDIA"),
     "s11": dict(type="quote", text="DOS PROBLEMAS\nQUE NADIE CALCULÓ"),
     "s13": dict(type="year", year="1973", sub="CRISIS DEL PETRÓLEO"),
@@ -184,9 +175,9 @@ FALLBACK = {
     "s33": dict(type="quote", text="90 SEGUNDOS"),
     "s40": dict(type="year", year="2001", sub="VUELVE EN NOVIEMBRE, TRAS EL 11-S"),
     "s45": dict(type="stamp", text="AL MUSEO", stamp="2003", col="yellow"),
-    "s47": dict(type="year", year="2025", sub="BOOM XB-1 ROMPE LA BARRERA DEL SONIDO"),
     "s50": dict(type="quote", text="NASA X-59\nUN GOLPE SUAVE, NO UN TRUENO"),
     "s54": dict(type="quote", text="SUSCRÍBETE\nCADA SEMANA, UN NUEVO BALANCE"),
+    "s52": dict(type="versus", title="CRUZAR EL ATLÁNTICO", left=["CONCORDE", "< 3 h 30"], right=["HOY", "≈ 7 h"], mid="VS", lcol="yellow", rcol="red"),
 }
 
 PRONUNCIA = {"Concorde": "Concord", "Toulouse": "Tulús", "Tupolev": "Túpolev", "Boeing": "Bóing", "Pan Am": "Pan Am", "TWA": "te dóble u a",
@@ -200,12 +191,12 @@ SHORTS = {
     "a": {"bar": "MÁS LENTOS QUE EN 1996", "scenes": [
         dict(id="a01", text="Dos horas y cincuenta y tres minutos. Eso tardó un avión de pasajeros en ir de Nueva York a Londres en mil novecientos noventa y seis.", key="concorde_takeoff"),
         dict(id="a02", text="Hoy ese viaje dura unas siete horas. El Concorde dejó de volar en dos mil tres, y nadie lo reemplazó.", key="concorde_museum"),
-        dict(id="a03", text="La historia completa, en el vídeo del canal.", key="concorde_ground"),
+        dict(id="a03", text="La historia completa, en el vídeo del canal.", key="concorde_crowd"),
     ]},
     "b": {"bar": "EL CONCORDE EN LATINOAMÉRICA", "scenes": [
         dict(id="b01", text="El avión más rápido de la historia volaba a Río de Janeiro, a Caracas y a Ciudad de México.", key="rio_bay"),
-        dict(id="b02", text="Era el Concorde, de Air France, a finales de los setenta. Cruzaba el Atlántico al doble de la velocidad del sonido.", key="concorde_takeoff"),
-        dict(id="b03", text="En mil novecientos ochenta y dos esas rutas se cerraron. La historia completa, en el vídeo del canal.", key="concorde_ground"),
+        dict(id="b02", text="Era el Concorde, de Air France, a finales de los setenta. Cruzaba el Atlántico al doble de la velocidad del sonido.", key="concorde_nose"),
+        dict(id="b03", text="En mil novecientos ochenta y dos esas rutas se cerraron. La historia completa, en el vídeo del canal.", key="concorde_crowd"),
     ]},
 }
 FALLBACK.update({
@@ -215,14 +206,36 @@ FALLBACK.update({
     "b03": dict(type="quote", text="LA HISTORIA COMPLETA\nEN EL CANAL 👆"),
 })
 
-THUMBS = []  # se definen al tener las imágenes
-THUMBS_TOP = []
+THUMBS = [
+    dict(img="concorde_takeoff", zoom=1.05, cx=0.7, cy=0.3, shade=["left", 240, 0.6], items=[
+        ["text", 45, 40, "3 H", 230, "yellow", "la"], ["text", 45, 300, "→ 7 H", 200, "white", "la"], ["badge", 45, 560, 470, 680, "¿POR QUÉ?", 95]]),
+    dict(img="concorde_museum", zoom=1.15, cx=0.85, cy=0.55, shade=["left", 235, 0.62], items=[
+        ["text", 45, 60, "MÁS LENTOS", 150, "white", "la"], ["text", 45, 250, "QUE EN", 150, "white", "la"], ["text", 45, 440, "1996", 190, "yellow", "la"]]),
+    dict(img="concorde_crowd", zoom=1.1, cx=0.6, cy=0.3, shade=["left", 220, 0.55], items=[
+        ["text", 45, 60, "2 H 53", 210, "yellow", "la"], ["text", 45, 330, "NY → LONDRES", 100, "white", "la"], ["stamp", "RÉCORD", 960, 560, -10, 120]]),
+    dict(img="concorde_cabin", zoom=1.05, cx=0.5, shade=["left", 235, 0.65], items=[
+        ["text", 45, 60, "12.000 $", 190, "yellow", "la"], ["text", 45, 320, "POR UN", 130, "white", "la"], ["text", 45, 480, "BILLETE", 130, "white", "la"]]),
+    dict(img="concorde_nose", zoom=1.1, cx=0.7, shade=["left", 220, 0.55], items=[
+        ["text", 45, 60, "MACH 2", 220, "yellow", "la"], ["badge", 45, 360, 560, 490, "DESAPARECIÓ", 100]]),
+    dict(img="concorde_museum", zoom=1.15, cx=0.85, cy=0.55, shade=["left", 235, 0.62], items=[
+        ["text", 45, 60, "EL AVIÓN", 170, "white", "la"], ["text", 45, 290, "QUE", 170, "white", "la"], ["text", 45, 500, "PERDIMOS", 150, "red", "la"]]),
+    dict(img="concorde_wheels", zoom=1.1, cx=0.5, shade=["left", 230, 0.6], items=[
+        ["text", 45, 60, "90", 260, "red", "la"], ["text", 45, 360, "SEGUNDOS", 150, "white", "la"]]),
+    dict(img="concorde_takeoff", zoom=1.05, cx=0.7, cy=0.3, shade=["left", 240, 0.6], items=[
+        ["text", 45, 60, "NY → LONDRES", 110, "white", "la"], ["text", 45, 220, "2 H 53", 220, "yellow", "la"], ["badge", 45, 520, 430, 640, "EN 1996", 90]]),
+    dict(img="rio_bay", zoom=1.05, cx=0.5, shade=["left", 225, 0.6], items=[
+        ["text", 45, 60, "VOLABA", 160, "white", "la"], ["text", 45, 270, "A RÍO", 200, "yellow", "la"], ["badge", 45, 540, 560, 660, "Y A MÉXICO", 95]]),
+    dict(img="concorde_museum", zoom=1.15, cx=0.85, cy=0.55, shade=["left", 235, 0.62], items=[
+        ["text", 45, 60, "NADIE", 200, "white", "la"], ["text", 45, 320, "LO SUPERÓ", 160, "yellow", "la"], ["stamp", "RETIRADO", 900, 560, -10, 110]]),
+]
+THUMBS_TOP = [1, 8, 3]
 
 META = {
     "code": "014",
     "name": "Concorde",
     "intro_chapter": "Más lentos que en 1996",
     "titles": [
+        "Hace 30 años volábamos más rápido que hoy. ¿Qué pasó?",
         "En 1996 cruzábamos el Atlántico en 3 horas. ¿Por qué hoy tardamos 7?",
         "El avión más rápido de la historia volaba a Río, Caracas y México… y desapareció",
         "Concorde: el avión que nos hizo más rápidos que nunca (y por qué lo perdimos)",
@@ -238,8 +251,9 @@ META = {
         "Britannica y Aviation Safety Network: vuelo 4590 de Air France (25-jul-2000), causas y víctimas",
         "Boom Supersonic: XB-1 supersónico (28-ene-2025) y pedidos del Overture; AIAA y Travel Weekly: orden ejecutiva del 6-jun-2025; Federal Register (2-jul-2026)",
         "NASA: X-59, primer vuelo (28-oct-2025) y primer vuelo supersónico (5-jun-2026)",
+        "Fotos vía Wikimedia Commons: «Formerly very expensive seats. Concorde G-BOAG», de Clemens Vasters (CC BY 2.0); «British Airways Concorde at LAX», de Fitzgerald Whitney, Los Angeles Times / UCLA Library (CC BY 4.0); «Concorde - Intrepid Sea, Air & Space Museum», de Miguel Mendez (CC BY 2.0); «Concorde - Undercarriage and cooling fans embedded in the wheel rims», de Jorge Láscar (CC BY 2.0); «Concorde cockpit», de NH53 (CC BY 2.0); «Concorde at the Museum of Flight, Seattle», de Frank Kovalchek (CC BY 2.0); «Concorde at Sinsheim tail landing gear», de AlfvanBeem (CC0); «Concorde G-BOAG tail at the Museum of Flight», de WrongConcordeBro (CC0); «Rio skyline and Cristo Redentor from Sugarloaf Mountain», de Wilfredor (CC0); cola en una gasolinera (1973-1974), de David Falconer, Documerica / Archivos Nacionales de EE. UU. (dominio público); «Concorde G-BOAB, and other aircraft at Heathrow», de Mike McBey (CC BY 2.0); «X-59 Arrives at NASA Armstrong Following First Flight», NASA / Genaro Vavuris (dominio público)",
     ],
-    "disclosure": "Las imágenes generadas con IA son ilustraciones y no muestran aviones, personas ni lugares reales; las fotos reales son de Wikimedia Commons (créditos en las fuentes). Narración con voz sintética.",
+    "disclosure": "La escena del Concorde despegando al atardecer es una ilustración generada con IA: no muestra un vuelo real. El resto son fotos reales (Wikimedia Commons, créditos en las fuentes) de aviones conservados en museos y de escenas de la época, no de los vuelos concretos que se narran. Narración con voz sintética.",
     "altered": "Sí",
     "hashtags": "#Concorde #Aviones #Historia",
     "tags": ["concorde", "historia del concorde", "avión supersónico", "concorde río de janeiro", "boom overture", "nasa x-59", "aviación",
