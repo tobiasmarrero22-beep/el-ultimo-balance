@@ -30,7 +30,7 @@ SPEED = 1.0
 
 # Fotos reales de Wikimedia Commons (lugares) e ilustraciones IA (escenas sin personas reales reconocibles). Prompts para la IA:
 IMAGES = {
-    "airport_drive": "Photorealistic cinematic still, night, 1999, a young man driving an old silver sedan on a California highway toward a small airport, an older businessman in a suit in the back seat looking out the window, a private jet with lights on in the distance, warm dashboard light, documentary look, 16:9, no text, no logos",
+    "airport_drive": "Photorealistic cinematic still, night, 1999, view from the rear seat of an old sedan: a young man with both hands on the steering wheel is driving on a California highway toward a small airport, an older businessman in a dark suit sits in the back seat beside the camera, a private jet with lights on visible through the windshield, warm dashboard glow, documentary look, 16:9, no text, no logos, plain steering wheel without emblem",
     "garage_1999": "Photorealistic cinematic still, 1999, a tiny improvised office inside a garage in Buenos Aires, three young men in shirts working at bulky beige CRT computers on folding tables, tangled cables, a whiteboard with arrows, fluorescent light, night, documentary look, 16:9, no text, no logos",
     "phone_shopping": "Photorealistic cinematic still, 2020 lockdown, a woman at home on a sofa buying online on her smartphone, cardboard delivery boxes stacked by the door, soft window light, Latin American apartment, 16:9, no text, no logos, blank phone screen",
     "warehouse": "Photorealistic cinematic still, huge modern e-commerce fulfillment center at night, endless rows of shelves, yellow conveyor belts full of cardboard packages, workers in high-visibility vests, 16:9, no text, no logos",
@@ -89,7 +89,7 @@ SCENES = [
     dict(id="s18", text="Guarda ese número, porque más adelante vas a ver lo que eBay hizo con él.",
          visual=dict(type="quote", text="GUARDA ESTE NÚMERO:\n19,5 %"), abre="P3: ¿Qué hizo eBay con su parte de Mercado Libre?"),
     dict(id="s19", text="Mientras tanto, Mercado Libre pelea por cada usuario con su gran rival, DeRemate. En dos mil cinco deja de perder dinero, y en dos mil ocho termina comprando las operaciones de su competidor.",
-         visual=dict(type="timeline", title="LA GUERRA DE LAS SUBASTAS", points=[["1999", "Nacen Mercado Libre y DeRemate"], ["2005", "Mercado Libre deja de perder dinero"], ["2008", "Compra las operaciones de DeRemate"]], hl=2)),
+         visual=dict(type="timeline", title="LA GUERRA DE LAS SUBASTAS", points=[["1999", "Nacen los dos"], ["2005", "Deja de perder dinero"], ["2008", "Compra DeRemate"]], hl=2)),
 
     # --- 03 LA CONFIANZA ---
     dict(id="s20", text="Capítulo tres: la confianza.", visual=T("03", "La confianza")),
@@ -99,12 +99,12 @@ SCENES = [
          visual=dict(type="chat", title="# una compra en 2003", kicker="así funcionaba Mercado Pago", msgs=[
              ["comprador", "Listo, pagué. ¿Me lo mandás?"],
              ["Mercado Pago", "El dinero queda retenido hasta que recibas el producto", "alert"],
-             ["vendedor", "Enviado 📦"],
-             ["comprador", "¡Llegó! Libero el pago ✅"]])),
+             ["vendedor", "Enviado."],
+             ["comprador", "¡Llegó! Libero el pago."]])),
     dict(id="s23", text="Esa idea, pensada solo para dar confianza, terminó siendo un negocio enorme. En dos mil veinticinco, Mercado Pago facturó doce mil seiscientos millones de dólares.",
          visual=dict(type="num", start=0, end=12600, suffix=" M$", label="INGRESOS DE MERCADO PAGO (2025)")),
     dict(id="s23b", text="A fines de dos mil veinticinco lo usaban setenta y ocho millones de personas cada mes. Y además presta dinero: su cartera de créditos ya ronda los dieciocho mil millones de dólares.",
-         visual=dict(type="bars", title="MERCADO PAGO", data=[["USUARIOS AL MES (MILLONES, 2025)", 78], ["CRÉDITOS (MILES DE MILLONES DE $, 2026)", 18]], dec=0)),
+         visual=dict(type="bars", title="MERCADO PAGO", data=[["USUARIOS AL MES (M)", 78], ["CRÉDITOS (MIL M$)", 18]], dec=0)),
     dict(id="s24", text="Antes, en agosto de dos mil siete, Mercado Libre había salido a la bolsa en Nueva York, en el Nasdaq. Cada acción costaba dieciocho dólares.",
          visual=I("nasdaq", pop=["18 $ POR ACCIÓN"])),
     dict(id="s25", text="La empresa de la cochera de Saavedra cotizaba en el mismo mercado que Apple y Google. Y lo que venía era todavía más grande.",
@@ -114,7 +114,7 @@ SCENES = [
     dict(id="s26", text="Capítulo cuatro: el trono.", visual=T("04", "El trono")),
     dict(id="s27", text="La clave fue Brasil. Hoy, más de la mitad de lo que gana con el comercio electrónico sale de ese país, aunque la empresa naciera en Buenos Aires.",
          visual=dict(type="route", title="DE BUENOS AIRES A TODA LA REGIÓN", points={"Buenos Aires": [0.47, 0.84], "São Paulo": [0.66, 0.62],
-                     "Bogotá": [0.36, 0.26], "Ciudad de México": [0.16, 0.10], "Santiago": [0.33, 0.80]},
+                     "Bogotá": [0.36, 0.40], "Ciudad de México": [0.16, 0.26], "Santiago": [0.33, 0.80]},
                      routes=[["Buenos Aires", "São Paulo"], ["Buenos Aires", "Santiago"], ["Buenos Aires", "Bogotá"], ["Buenos Aires", "Ciudad de México"]])),
     dict(id="s28", text="Para entregar más rápido que nadie arma su propia red: almacenes gigantes, miles de camionetas y hasta aviones de carga que vuelan solo para Mercado Libre.",
          visual=I("warehouse", pop=["MERCADO ENVÍOS"])),
@@ -124,7 +124,7 @@ SCENES = [
          visual=dict(type="headline", kicker="AGOSTO DE 2020", text="Mercado Libre pasa a ser la empresa más valiosa de América Latina", mark="más valiosa", source="Paráfrasis de Economatica / CNN Brasil (agosto de 2020)"), cierra="P4"),
     dict(id="s31", text="Galperin se convierte en uno de los hombres más ricos del país. Y la acción que salió a dieciocho dólares llega a superar los dos mil seiscientos en dos mil veinticinco.",
          visual=dict(type="lines", title="PRECIO DE UNA ACCIÓN DE MERCADO LIBRE (DÓLARES)", x=["2007", "2016", "JUL 2025", "NOV 2026"],
-                     series=[["MERCADO LIBRE", [18, 168, 2645, 1462], "yellow"]])),
+                     series=[["ACCIÓN", [18, 168, 2645, 1462], "yellow"]])),
     dict(id="s32", text="Pero hubo alguien que se perdió casi todo ese viaje hacia arriba.",
          visual=dict(type="quote", text="ALGUIEN SE BAJÓ\nANTES DE TIEMPO")),
 
@@ -150,7 +150,7 @@ SCENES = [
     dict(id="s41b", text="Amazon respondió igualando ese mínimo. Y cada paquete barato que viaja gratis se come una parte de la ganancia.",
          visual=dict(type="stamp", text="AMAZON IGUALA", stamp="19 R$", col="red")),
     dict(id="s42", text="El cuatro de noviembre de dos mil veintiséis presentó sus resultados: vendió un cuarenta y cinco por ciento más, pero su margen cayó de casi un diez a un seis por ciento. Ganó menos de lo esperado.",
-         visual=dict(type="headline", kicker="4 DE NOVIEMBRE DE 2026", text="Mercado Libre vende un 45 % más… pero gana menos de lo esperado", mark="gana menos", source="Paráfrasis de la prensa financiera (resultados del 3.er trimestre)")),
+         visual=dict(type="headline", kicker="4 DE NOVIEMBRE DE 2026", text="Mercado Libre vende un 45% más… pero gana menos de lo esperado", mark="gana menos", source="Paráfrasis de la prensa financiera (resultados del 3.er trimestre)")),
     dict(id="s43", text="La acción se hundió. A principios de noviembre ya perdía casi un veinticinco por ciento en el año.",
          visual=dict(type="num", start=0, end=-24, suffix=" %", label="LA ACCIÓN EN 2026 (A PRINCIPIOS DE NOVIEMBRE)")),
     dict(id="s44", text="Y el trono ya se había perdido en marzo: Petrobras volvió a ser la empresa más valiosa de América Latina, y después la superaron también dos bancos brasileños.",
@@ -163,7 +163,7 @@ SCENES = [
     dict(id="s47", text="No tan rápido. Mercado Libre sigue creciendo como pocas empresas del mundo: en dos mil veinticinco facturó casi veintinueve mil millones de dólares, un treinta y nueve por ciento más que el año anterior.",
          visual=dict(type="num", start=0, end=28.9, dec=1, suffix=" MIL M$", label="INGRESOS DE 2025 (+39 %)")),
     dict(id="s48", text="Y a fines de ese año ya superaba los ochenta millones de compradores. Casi el doble de toda la población de Argentina.",
-         visual=dict(type="bars", title="MILLONES DE PERSONAS", data=[["POBLACIÓN DE ARGENTINA", 46], ["COMPRADORES DE MERCADO LIBRE", 80]], dec=0)),
+         visual=dict(type="bars", title="MILLONES DE PERSONAS", data=[["HABITANTES DE ARGENTINA", 46], ["COMPRADORES", 80]], dec=0)),
     dict(id="s49", text="La empresa dice que el envío gratis es una inversión y que espera recuperar el margen pronto. El mercado, por ahora, duda.",
          visual=dict(type="stamp", text="¿INVERSIÓN O ERROR?", stamp="2026", col="yellow"), cierra="P6"),
     dict(id="s50", text="Lo que nadie discute es el camino: de una cochera en Saavedra a vender en toda América Latina en veintisiete años.",
@@ -218,14 +218,36 @@ FALLBACK.update({
     "b03": dict(type="num", start=0, end=132500, suffix=" M$", label="VALOR MÁXIMO (2025)"),
 })
 
-THUMBS = []  # se definen al tener las imágenes
-THUMBS_TOP = []
+THUMBS = [
+    dict(img="trading_red", zoom=1.1, cx=0.75, shade=["left", 235, 0.6], items=[
+        ["text", 45, 40, "-60.000", 200, "red", "la"], ["text", 45, 270, "MILLONES", 150, "white", "la"], ["badge", 45, 470, 640, 590, "MERCADO LIBRE", 90]]),
+    dict(img="trading_red", zoom=1.1, cx=0.75, shade=["left", 235, 0.6], items=[
+        ["text", 45, 50, "132.000", 170, "yellow", "la"], ["text", 45, 250, "→ 74.000", 170, "red", "la"], ["badge", 45, 480, 520, 600, "MILLONES $", 95]]),
+    dict(img="garage_1999", zoom=1.05, cx=0.6, shade=["left", 235, 0.62], items=[
+        ["text", 45, 50, "DE UNA", 150, "white", "la"], ["text", 45, 220, "COCHERA…", 150, "white", "la"], ["text", 45, 420, "132.000 M$", 150, "yellow", "la"]]),
+    dict(img="airport_drive", zoom=1.05, cx=0.7, shade=["left", 230, 0.6], items=[
+        ["text", 45, 50, "UN VIAJE", 160, "white", "la"], ["text", 45, 240, "AL AEROPUERTO", 110, "yellow", "la"], ["badge", 45, 470, 700, 590, "= MERCADO LIBRE", 85]]),
+    dict(img="trading_red", zoom=1.1, cx=0.75, shade=["left", 235, 0.6], items=[
+        ["text", 45, 60, "¿SE CAE?", 210, "red", "la"], ["badge", 45, 360, 640, 480, "MERCADO LIBRE", 90]]),
+    dict(img="warehouse", zoom=1.05, cx=0.5, shade=["left", 235, 0.62], items=[
+        ["text", 45, 50, "-60.000 M$", 170, "red", "la"], ["text", 45, 270, "EN 18 MESES", 130, "white", "la"]]),
+    dict(img="nasdaq", zoom=1.0, cx=0.5, shade=["left", 235, 0.6], items=[
+        ["text", 45, 50, "18 $", 190, "white", "la"], ["text", 45, 270, "→ 2.645 $", 170, "yellow", "la"], ["badge", 45, 500, 470, 620, "¿Y AHORA?", 95]]),
+    dict(img="garage_1999", zoom=1.05, cx=0.6, shade=["left", 235, 0.62], items=[
+        ["text", 45, 50, "SAAVEDRA", 160, "white", "la"], ["text", 45, 240, "1999", 190, "yellow", "la"], ["stamp", "132.000 M$", 900, 560, -8, 110]]),
+    dict(img="trading_red", zoom=1.1, cx=0.75, shade=["left", 235, 0.6], items=[
+        ["text", 45, 50, "EBAY", 190, "white", "la"], ["text", 45, 270, "VENDIÓ ANTES", 140, "red", "la"], ["badge", 45, 480, 700, 600, "HOY: 11.800 M$", 95]]),
+    dict(img="phone_shopping", zoom=1.05, cx=0.4, shade=["right", 235, 0.6], items=[
+        ["text", 1235, 60, "80", 230, "yellow", "ra"], ["text", 1235, 320, "MILLONES", 130, "white", "ra"], ["text", 1235, 480, "DE CLIENTES", 100, "white", "ra"]]),
+]
+THUMBS_TOP = [1, 2, 4]
 
 META = {
     "code": "015",
     "name": "Mercado Libre",
     "intro_chapter": "60.000 millones menos",
     "titles": [
+        "¿Qué le está pasando a Mercado Libre?",
         "Mercado Libre perdió 60.000 millones en un año y medio. ¿Qué está pasando?",
         "Nació en una cochera de Saavedra… y llegó a valer 132.000 millones",
         "El viaje al aeropuerto que creó Mercado Libre (y la caída que nadie esperaba)",
@@ -241,10 +263,11 @@ META = {
         "Investing.com (máximo de 2.645 $ y ~132.500 M$, jul-2025); cotización del 16-nov-2026 (1.462 $, 73.540 M$); StockStory (5-nov-2026)",
         "SEC (8-K de mayo de 2025 y DEF 14A de 2026) y Bloomberg Línea: Galperin, presidente ejecutivo; Ariel Szarfsztejn, CEO (1-ene-2026)",
         "Bloomberg Línea, Reuters e InfoMoney: envío gratis desde 19 reales en Brasil (jun-2025); Aviacionline y The Logistics World: aviones de carga",
+        "Fotos vía Wikimedia Commons: «Stanford University Main Quad», de Steve Jurvetson (CC BY 2.0); «Nasdaq MarketSite», de ajay_suresh (CC BY 2.0); «Avenida 9 de Julio, Buenos Aires», de leonardo samrani (CC BY 2.0)",
         "Forbes Argentina e iProUP: Warren Buffett en la clase de Jack McDonald y los compañeros que fueron en el auto (relato de Galperin); Itaú BBA vía Buenos Aires Times: Amazon iguala el envío gratis",
         "MercadoLibre (resultados de 2025, feb-2026) y Motley Fool / StockStory / 24/7 Wall St. (resultados del 3.er trimestre de 2026, 4-nov-2026)",
     ],
-    "disclosure": "Las escenas del viaje al aeropuerto, la cochera, el almacén, la compra por el móvil y la sala de bolsa son ilustraciones generadas con IA: no muestran personas ni lugares reales. Narración con voz sintética. Este vídeo cuenta la historia de una empresa: no es una recomendación de inversión.",
+    "disclosure": "Las escenas del viaje al aeropuerto, la cochera, el almacén, la compra por el móvil y la sala de bolsa son ilustraciones generadas con IA: no muestran personas ni lugares reales. Las fotos de Stanford, el Nasdaq y Buenos Aires son reales (Wikimedia Commons, créditos en las fuentes). Narración con voz sintética. Este vídeo cuenta la historia de una empresa: no es una recomendación de inversión.",
     "altered": "Sí",
     "hashtags": "#MercadoLibre #Galperin #Argentina",
     "tags": ["mercado libre", "historia de mercado libre", "marcos galperin", "mercado pago", "ebay", "empresas argentinas", "argentina",
@@ -254,10 +277,10 @@ META = {
     "category": "Educación",
     "shorts": {
         "a": {"title": "eBay vendió su parte de Mercado Libre por 1.370 millones. Hoy valdría casi 12.000",
-              "description": "En 2016, eBay vendió sus 8,1 millones de acciones de Mercado Libre a 168 $. La historia completa en el canal.\nFuentes: Motley Fool, SEC (2016); cotización de noviembre de 2026.\n#MercadoLibre #eBay #shorts",
+              "description": "En 2016, eBay vendió sus 8,1 millones de acciones de Mercado Libre a 168 $. La historia completa en el canal.\nFuentes: Motley Fool, SEC (2016); cotización de noviembre de 2026. Algunas imágenes son ilustraciones generadas con IA. No es una recomendación de inversión.\n#MercadoLibre #eBay #shorts",
               "tags": ["mercado libre", "ebay", "acciones", "argentina", "shorts"]},
         "b": {"title": "Un argentino llevó a un millonario al aeropuerto… y así nació Mercado Libre",
-              "description": "El viaje en auto con John Muse que terminó en la primera gran inversión de Mercado Libre (1999). La historia completa en el canal.\nFuentes: Forbes Argentina, El Cronista, Wikipedia.\n#MercadoLibre #Galperin #shorts",
+              "description": "El viaje en auto con John Muse que terminó en la primera gran inversión de Mercado Libre (1999). La historia completa en el canal.\nFuentes: Forbes Argentina, El Cronista, Wikipedia. Imágenes ilustrativas generadas con IA.\n#MercadoLibre #Galperin #shorts",
               "tags": ["mercado libre", "marcos galperin", "argentina", "emprendedores", "shorts"]},
     },
 }

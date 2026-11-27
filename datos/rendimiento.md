@@ -128,3 +128,13 @@ antes/después + cifra grande; las de 15+ min no rinden mejor que las de 8–10.
 Lecturas: el cuello de botella son las impresiones (desde el 004, YouTube casi no ofrece los largos nuevos). Con impresiones
 suficientes, CTR bajo en BYD, BMW y Ghosn (<2 %) → probar miniatura/título nuevos; Spirit y Volkswagen tienen buen CTR pero
 nadie los ve. Los Shorts traen suscriptores (Forever 21 37 s: 4; Nissan: 2) → enlazar cada Short a su largo.
+
+## 2026-11-27 — Todos los vídeos de El Último Balance (API pública; 24 suscriptores, 24.394 vistas)
+Shorts más vistos: Stellantis «1 de cada 3 autos en Argentina…» 2.170 (11 días) · Navidad de Musk 2.004 · último vocho en México 1.736 ·
+«Musk se rió…» 1.604 · Peugeot/Tavares 1.538 · Roomba 1.529. Concorde (Short A) 881 en menos de 1 día.
+Largos: Forever 21 808 · BYD 169 · Stellantis 160 · Red Lobster 117 · BMW 43 · Concorde 41 (1 día) · Take-Two 2 (5 días).
+Lecturas: el ángulo argentino es el que más rinde en Shorts; los largos que funcionan son marcas que todos conocen. Take-Two (sin ángulo
+local y tema de nicho) no arrancó. En YouTube en español, las historias de empresas argentinas sacan 300.000-1.000.000 de vistas
+(Bizelaneas: SanCor, Quilmes, Musimundo, Garbarino) → siguiente tanda: empresas conocidas en Argentina (015 Mercado Libre; candidatas:
+Garbarino, Pumper Nic, SanCor).
+

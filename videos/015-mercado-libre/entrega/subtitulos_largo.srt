@@ -1,0 +1,600 @@
+1
+00:00:00,000 --> 00:00:04,870
+En julio de dos mil veinticinco, Mercado Libre valía ciento treinta y dos mil
+
+2
+00:00:04,870 --> 00:00:06,135
+millones de dólares.
+
+3
+00:00:06,135 --> 00:00:09,613
+Ninguna empresa nacida en Argentina había valido tanto.
+
+4
+00:00:09,963 --> 00:00:15,385
+Hoy, a mediados de noviembre de dos mil veintiséis, vale unos setenta y cuatro mil
+
+5
+00:00:15,385 --> 00:00:15,980
+millones.
+
+6
+00:00:15,980 --> 00:00:20,543
+En un año y medio se evaporaron casi sesenta mil millones de dólares.
+
+7
+00:00:20,893 --> 00:00:24,046
+Su fundador acaba de dejar de ser el director general.
+
+8
+00:00:24,046 --> 00:00:28,076
+Y este año perdió el título de empresa más valiosa de América Latina.
+
+9
+00:00:28,426 --> 00:00:31,859
+Para entender qué está pasando hay que volver al principio:
+
+10
+00:00:31,859 --> 00:00:36,224
+a un estudiante argentino que se ofreció a llevar a un desconocido hasta el
+
+11
+00:00:36,224 --> 00:00:36,864
+aeropuerto.
+
+12
+00:00:37,814 --> 00:00:38,653
+Capítulo uno:
+
+13
+00:00:38,653 --> 00:00:40,139
+un viaje al aeropuerto.
+
+14
+00:00:41,039 --> 00:00:43,147
+Mil novecientos noventa y nueve.
+
+15
+00:00:43,147 --> 00:00:48,616
+Marcos Galperin, un porteño de veintisiete años, estudia un posgrado en negocios en
+
+16
+00:00:48,616 --> 00:00:51,383
+la Universidad de Stanford, en California.
+
+17
+00:00:51,733 --> 00:00:52,773
+Tiene una idea:
+
+18
+00:00:52,773 --> 00:00:58,316
+hacer para América Latina lo que eBay, la página de subastas, estaba haciendo en
+
+19
+00:00:58,316 --> 00:00:59,356
+Estados Unidos.
+
+20
+00:00:59,356 --> 00:01:01,227
+Le falta lo más importante:
+
+21
+00:01:01,227 --> 00:01:01,712
+dinero.
+
+22
+00:01:02,062 --> 00:01:07,009
+Su profesor de finanzas, Jack McDonald, lleva a clase a invitados de lujo.
+
+23
+00:01:07,009 --> 00:01:12,491
+Según contó el propio Galperin, allí llegó a conocer a Warren Buffett, el inversor
+
+24
+00:01:12,491 --> 00:01:13,895
+más famoso del mundo.
+
+25
+00:01:14,245 --> 00:01:17,223
+Y un día, McDonald le consigue una oportunidad:
+
+26
+00:01:17,223 --> 00:01:22,291
+otro inversor millonario, John Muse, viene a dar una charla, y alguien tiene que
+
+27
+00:01:22,291 --> 00:01:24,825
+llevarlo después hasta su avión privado.
+
+28
+00:01:25,175 --> 00:01:30,129
+Ese alguien es Galperin, y dos compañeros de clase se suben también al auto.
+
+29
+00:01:30,129 --> 00:01:32,149
+En el camino le cuenta su idea.
+
+30
+00:01:32,149 --> 00:01:37,559
+Y según el relato del propio Galperin, al despedirse, Muse le dice que le encanta y
+
+31
+00:01:37,559 --> 00:01:38,863
+que quiere invertir.
+
+32
+00:01:39,213 --> 00:01:39,825
+Lo cumple.
+
+33
+00:01:39,825 --> 00:01:44,538
+En noviembre de mil novecientos noventa y nueve, Mercado Libre consigue siete
+
+34
+00:01:44,538 --> 00:01:49,434
+millones seiscientos mil dólares, y uno de los que pone el dinero es el fondo de
+
+35
+00:01:49,434 --> 00:01:49,740
+Muse.
+
+36
+00:01:50,090 --> 00:01:55,018
+Para entonces, la empresa ya había arrancado en una cochera de la curtiembre de su
+
+37
+00:01:55,018 --> 00:01:57,542
+familia, en el barrio porteño de Saavedra.
+
+38
+00:01:57,542 --> 00:02:00,487
+Un garaje de Buenos Aires contra el gigante eBay.
+
+39
+00:02:00,837 --> 00:02:05,625
+Pero apenas unos meses después explota la burbuja de las empresas de internet.
+
+40
+00:02:05,625 --> 00:02:08,203
+Y en Argentina se viene algo todavía peor.
+
+41
+00:02:09,153 --> 00:02:10,238
+Capítulo dos:
+
+42
+00:02:10,238 --> 00:02:11,322
+el corralito.
+
+43
+00:02:12,222 --> 00:02:13,780
+Diciembre de dos mil uno.
+
+44
+00:02:13,780 --> 00:02:18,830
+Argentina entra en una de las peores crisis de su historia, y el corralito deja a
+
+45
+00:02:18,830 --> 00:02:22,383
+millones de personas sin poder sacar su dinero del banco.
+
+46
+00:02:22,733 --> 00:02:24,325
+Y pasa algo inesperado:
+
+47
+00:02:24,325 --> 00:02:29,861
+mucha gente empieza a vender sus cosas en Mercado Libre para conseguir efectivo.
+
+48
+00:02:29,861 --> 00:02:33,182
+En plena crisis, las visitas a la página crecen.
+
+49
+00:02:33,532 --> 00:02:36,731
+Ese mismo año llega una sorpresa desde Estados Unidos:
+
+50
+00:02:36,731 --> 00:02:41,055
+eBay, el gigante al que Galperin quería imitar, se convierte en su socio.
+
+51
+00:02:41,405 --> 00:02:46,410
+eBay le entrega su página de subastas en Brasil a cambio del diecinueve coma cinco
+
+52
+00:02:46,410 --> 00:02:48,119
+por ciento de Mercado Libre.
+
+53
+00:02:48,469 --> 00:02:52,596
+Guarda ese número, porque más adelante vas a ver lo que eBay hizo con él.
+
+54
+00:02:52,946 --> 00:02:58,331
+Mientras tanto, Mercado Libre pelea por cada usuario con su gran rival, DeRemate.
+
+55
+00:02:58,331 --> 00:03:03,583
+En dos mil cinco deja de perder dinero, y en dos mil ocho termina comprando las
+
+56
+00:03:03,583 --> 00:03:05,511
+operaciones de su competidor.
+
+57
+00:03:06,461 --> 00:03:07,450
+Capítulo tres:
+
+58
+00:03:07,450 --> 00:03:08,368
+la confianza.
+
+59
+00:03:09,268 --> 00:03:14,281
+Había un problema que en América Latina frenaba a todo el comercio por internet:
+
+60
+00:03:14,281 --> 00:03:15,283
+la desconfianza.
+
+61
+00:03:15,283 --> 00:03:18,228
+¿Quién le paga por adelantado a un desconocido?
+
+62
+00:03:18,578 --> 00:03:22,505
+En noviembre de dos mil tres, Mercado Libre lanza **Mercado Pago**:
+
+63
+00:03:22,505 --> 00:03:27,371
+el comprador deja el dinero en manos de la empresa, y el vendedor solo cobra cuando
+
+64
+00:03:27,371 --> 00:03:28,426
+el producto llega.
+
+65
+00:03:28,776 --> 00:03:33,745
+Esa idea, pensada solo para dar confianza, terminó siendo un negocio enorme.
+
+66
+00:03:33,745 --> 00:03:38,780
+En dos mil veinticinco, Mercado Pago facturó doce mil seiscientos millones de
+
+67
+00:03:38,780 --> 00:03:39,303
+dólares.
+
+68
+00:03:39,653 --> 00:03:44,931
+A fines de dos mil veinticinco lo usaban setenta y ocho millones de personas cada
+
+69
+00:03:44,931 --> 00:03:45,192
+mes.
+
+70
+00:03:45,192 --> 00:03:46,691
+Y además presta dinero:
+
+71
+00:03:46,691 --> 00:03:51,252
+su cartera de créditos ya ronda los dieciocho mil millones de dólares.
+
+72
+00:03:51,602 --> 00:03:56,830
+Antes, en agosto de dos mil siete, Mercado Libre había salido a la bolsa en Nueva
+
+73
+00:03:56,830 --> 00:03:58,057
+York, en el Nasdaq.
+
+74
+00:03:58,057 --> 00:04:00,509
+Cada acción costaba dieciocho dólares.
+
+75
+00:04:00,859 --> 00:04:05,954
+La empresa de la cochera de Saavedra cotizaba en el mismo mercado que Apple y
+
+76
+00:04:05,954 --> 00:04:06,417
+Google.
+
+77
+00:04:06,417 --> 00:04:08,931
+Y lo que venía era todavía más grande.
+
+78
+00:04:09,881 --> 00:04:11,152
+Capítulo cuatro:
+
+79
+00:04:11,152 --> 00:04:11,867
+el trono.
+
+80
+00:04:12,767 --> 00:04:14,020
+La clave fue Brasil.
+
+81
+00:04:14,020 --> 00:04:19,095
+Hoy, más de la mitad de lo que gana con el comercio electrónico sale de ese país,
+
+82
+00:04:19,095 --> 00:04:21,727
+aunque la empresa naciera en Buenos Aires.
+
+83
+00:04:22,077 --> 00:04:25,893
+Para entregar más rápido que nadie arma su propia red:
+
+84
+00:04:25,893 --> 00:04:31,548
+almacenes gigantes, miles de camionetas y hasta aviones de carga que vuelan solo
+
+85
+00:04:31,548 --> 00:04:32,891
+para Mercado Libre.
+
+86
+00:04:33,241 --> 00:04:35,027
+Y entonces llega la pandemia.
+
+87
+00:04:35,027 --> 00:04:40,014
+Con la gente encerrada en casa, millones de latinoamericanos compran por internet
+
+88
+00:04:40,014 --> 00:04:40,000
+por primera vez.
+
+89
+00:04:41,350 --> 00:04:46,426
+En agosto de dos mil veinte, Mercado Libre supera a la minera Vale y a la petrolera
+
+90
+00:04:46,426 --> 00:04:50,340
+Petrobras y pasa a ser la empresa más valiosa de América Latina.
+
+91
+00:04:50,340 --> 00:04:54,071
+Una empresa argentina por delante de los gigantes brasileños.
+
+92
+00:04:54,421 --> 00:04:58,097
+Galperin se convierte en uno de los hombres más ricos del país.
+
+93
+00:04:58,097 --> 00:05:02,998
+Y la acción que salió a dieciocho dólares llega a superar los dos mil seiscientos en
+
+94
+00:05:02,998 --> 00:05:04,165
+dos mil veinticinco.
+
+95
+00:05:04,515 --> 00:05:08,094
+Pero hubo alguien que se perdió casi todo ese viaje hacia arriba.
+
+96
+00:05:09,044 --> 00:05:10,035
+Capítulo cinco:
+
+97
+00:05:10,035 --> 00:05:11,159
+el error de eBay.
+
+98
+00:05:12,059 --> 00:05:15,271
+¿Recuerdas el diecinueve coma cinco por ciento de eBay?
+
+99
+00:05:15,271 --> 00:05:20,001
+En octubre de dos mil dieciséis, eBay vendió todas sus acciones de Mercado Libre.
+
+100
+00:05:20,351 --> 00:05:25,148
+Ocho millones cien mil acciones, a ciento sesenta y ocho dólares cada una:
+
+101
+00:05:25,148 --> 00:05:27,612
+unos mil trescientos setenta millones.
+
+102
+00:05:27,612 --> 00:05:29,363
+Parecía un negocio redondo.
+
+103
+00:05:29,713 --> 00:05:34,557
+Pero esas mismas acciones valdrían hoy casi doce mil millones de dólares.
+
+104
+00:05:34,557 --> 00:05:38,803
+Y en julio de dos mil veinticinco, más de veintiún mil millones.
+
+105
+00:05:39,153 --> 00:05:43,813
+Galperin, en cambio, siguió al frente de su empresa durante veintiséis años.
+
+106
+00:05:43,813 --> 00:05:48,166
+Hasta que, en mayo de dos mil veinticinco, anunció que dejaba el cargo.
+
+107
+00:05:49,116 --> 00:05:50,171
+Capítulo seis:
+
+108
+00:05:50,171 --> 00:05:51,754
+sesenta mil millones.
+
+109
+00:05:52,654 --> 00:05:57,636
+El uno de enero de dos mil veintiséis, Galperin pasó a presidir el directorio y le
+
+110
+00:05:57,636 --> 00:06:02,739
+dejó el puesto de director general a Ariel Szarfsztejn, hasta entonces jefe del área
+
+111
+00:06:02,739 --> 00:06:03,469
+de comercio.
+
+112
+00:06:03,819 --> 00:06:06,347
+Él lo llamó un cambio generacional.
+
+113
+00:06:06,347 --> 00:06:09,020
+Pero el nuevo jefe heredó una guerra:
+
+114
+00:06:09,020 --> 00:06:14,294
+en Brasil, la competencia de Shopee, Temu y Amazon se había vuelto feroz.
+
+115
+00:06:14,644 --> 00:06:20,191
+Para defenderse, Mercado Libre bajó el mínimo para el envío gratis en Brasil de
+
+116
+00:06:20,191 --> 00:06:22,719
+setenta y nueve a diecinueve reales.
+
+117
+00:06:22,719 --> 00:06:26,582
+Más pedidos… pero más pequeños y más caros de entregar.
+
+118
+00:06:26,932 --> 00:06:29,206
+Amazon respondió igualando ese mínimo.
+
+119
+00:06:29,206 --> 00:06:33,514
+Y cada paquete barato que viaja gratis se come una parte de la ganancia.
+
+120
+00:06:33,864 --> 00:06:38,268
+El cuatro de noviembre de dos mil veintiséis presentó sus resultados:
+
+121
+00:06:38,268 --> 00:06:43,566
+vendió un cuarenta y cinco por ciento más, pero su margen cayó de casi un diez a un
+
+122
+00:06:43,566 --> 00:06:44,587
+seis por ciento.
+
+123
+00:06:44,587 --> 00:06:46,246
+Ganó menos de lo esperado.
+
+124
+00:06:46,596 --> 00:06:47,803
+La acción se hundió.
+
+125
+00:06:47,803 --> 00:06:52,448
+A principios de noviembre ya perdía casi un veinticinco por ciento en el año.
+
+126
+00:06:52,798 --> 00:06:55,373
+Y el trono ya se había perdido en marzo:
+
+127
+00:06:55,373 --> 00:07:00,331
+Petrobras volvió a ser la empresa más valiosa de América Latina, y después la
+
+128
+00:07:00,331 --> 00:07:02,907
+superaron también dos bancos brasileños.
+
+129
+00:07:03,257 --> 00:07:06,131
+Entonces, ¿es el principio del fin de Mercado Libre?
+
+130
+00:07:07,081 --> 00:07:07,981
+Capítulo siete:
+
+131
+00:07:07,981 --> 00:07:09,301
+¿el principio del fin?
+
+132
+00:07:10,201 --> 00:07:11,104
+No tan rápido.
+
+133
+00:07:11,104 --> 00:07:14,976
+Mercado Libre sigue creciendo como pocas empresas del mundo:
+
+134
+00:07:14,976 --> 00:07:20,331
+en dos mil veinticinco facturó casi veintinueve mil millones de dólares, un treinta
+
+135
+00:07:20,331 --> 00:07:23,105
+y nueve por ciento más que el año anterior.
+
+136
+00:07:23,455 --> 00:07:27,938
+Y a fines de ese año ya superaba los ochenta millones de compradores.
+
+137
+00:07:27,938 --> 00:07:31,057
+Casi el doble de toda la población de Argentina.
+
+138
+00:07:31,407 --> 00:07:36,806
+La empresa dice que el envío gratis es una inversión y que espera recuperar el
+
+139
+00:07:36,806 --> 00:07:37,776
+margen pronto.
+
+140
+00:07:37,776 --> 00:07:39,714
+El mercado, por ahora, duda.
+
+141
+00:07:40,064 --> 00:07:42,241
+Lo que nadie discute es el camino:
+
+142
+00:07:42,241 --> 00:07:47,300
+de una cochera en Saavedra a vender en toda América Latina en veintisiete años.
+
+143
+00:07:47,650 --> 00:07:51,944
+Así que la próxima vez que compres algo en Mercado Libre, acuérdate:
+
+144
+00:07:51,944 --> 00:07:56,934
+todo empezó con un estudiante que se ofreció a llevar a un desconocido hasta el
+
+145
+00:07:56,934 --> 00:07:57,629
+aeropuerto.
+
+146
+00:07:57,979 --> 00:08:03,306
+Y tú, ¿crees que Mercado Libre va a recuperar el trono… o que su mejor momento ya
+
+147
+00:08:03,306 --> 00:08:03,635
+pasó?
+
+148
+00:08:03,635 --> 00:08:05,345
+Te leo en los comentarios.
+
+149
+00:08:05,695 --> 00:08:10,175
+Y si te gustan las historias de empresas que suben y caen, suscríbete:
+
+150
+00:08:10,175 --> 00:08:12,095
+cada semana, un nuevo balance.
+
